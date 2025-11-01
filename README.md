@@ -21,3 +21,8 @@ Welcome to my **remote QA Engineer** journey — built with **Playwright + Pytho
 ### Run It
 ```bash
 python test_login.py
+
+### Proof
+
+**Successful Login**  
+![Login Success](login_success.png)
