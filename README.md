@@ -18,11 +18,11 @@ Welcome to my **remote QA Engineer** journey — built with **Playwright + Pytho
 - Takes **screenshots on pass/fail**
 - 100% async-ready (no manual steps)
 
-### Run It
-```bash
-python test_login.py
-
 ### Proof
 
 **Successful Login**  
 ![Login Success](login_success.png)
+
+### Run It
+```bash
+python test_login.py
